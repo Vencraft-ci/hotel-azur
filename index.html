@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hôtel Azur Abidjan — Chambres, piscine &amp; restaurant</title>
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+<link rel="apple-touch-icon" href="images/favicon-192.png">
+<link rel="shortcut icon" href="favicon.ico">
+<meta name="theme-color" content="#0A2060">
+<meta property="og:title" content="Hôtel Azur — Abidjan">
+<meta property="og:description" content="Chambres modernes, piscine, restaurant et parking sécurisé. Réservation directe en un clic.">
+<meta property="og:type" content="website">
+<!-- Pour le partage (WhatsApp, Facebook…), remplacez par l’URL complète une fois le site en ligne -->
+<meta property="og:image" content="images/vignette-hotel-azur.jpg">
+<meta name="description" content="Hôtel Azur : chambres modernes, piscine, restaurant et parking sécurisé à Abidjan. Réservation directe en un clic.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A2060;--night:#07153F;--azur:#1F5FA8;--sand:#C9A66B;--sand-d:#A8834A;--ivory:#FAF8F3;--white:#fff;--ink:#1B2236;--mute:#5E667A;--line:#E7E2D6;--r:18px;
+--serif:"Playfair Display",Georgia,serif;--sans:Inter,system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:var(--sans);color:var(--ink);background:var(--ivory);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+section{padding:88px 0}
+.eyebrow{font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--sand-d);font-weight:600;display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--sand)}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(1.9rem,4vw,2.9rem);line-height:1.15;color:var(--navy);margin:14px 0 14px}
+.lead{color:var(--mute);max-width:620px}
+svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* Image slots : remplacez le fichier indiqué dans data-name */
+.ph{position:relative;overflow:hidden;background:linear-gradient(135deg,#dfe8f4,#c5d6ec);isolation:isolate}
+.ph::before{content:attr(data-name);position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:16px;font:500 .78rem/1.4 ui-monospace,monospace;color:var(--azur);z-index:0}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+
+/* Nav */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:.3s}
+header.s{background:rgba(250,248,243,.92);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-img{width:46px;height:46px;border-radius:10px;background:#fff;padding:3px;object-fit:contain}
+.logo b{font-family:var(--serif);font-weight:600;font-size:1.25rem;color:#fff;transition:.3s}
+header.s .logo b{color:var(--navy)}
+.links{display:flex;gap:34px;font-size:.92rem;font-weight:500}
+.links a{color:#fff;position:relative;padding:4px 0;transition:color .3s}
+header.s .links a{color:var(--ink)}
+.links a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--sand);transition:.3s}
+.links a:hover::after{width:100%}
+.burger{display:none;background:none;border:0;color:#fff;padding:8px;cursor:pointer}
+header.s .burger{color:var(--navy)}
+
+/* Hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;padding:0}
+.hero .ph{position:absolute;inset:0;background:linear-gradient(160deg,#1F5FA8,#07153F)}
+.hero .ph::before{color:#cfe0f5;align-items:start;padding-top:96px}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,21,63,.6) 0%,rgba(7,21,63,.32) 45%,rgba(7,21,63,.88) 100%);z-index:1}
+.hero .wrap{position:relative;z-index:2;padding-bottom:120px;padding-top:140px}
+.hero .eyebrow{color:#F6E4BC;font-weight:600;text-shadow:0 1px 12px rgba(7,21,63,.7)}.hero .eyebrow::before{background:#F6E4BC}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.4rem,6.4vw,5rem);line-height:1.05;max-width:880px;margin:18px 0}
+.hero h1{text-shadow:0 2px 26px rgba(7,21,63,.55)}.hero h1 em{font-style:normal;font-weight:600;color:#F6E4BC;background:rgba(7,21,63,.62);padding:.02em .22em .06em;border-radius:.14em;-webkit-box-decoration-break:clone;box-decoration-break:clone;text-shadow:none}
+.hero p{max-width:560px;font-size:1.08rem;color:#e4ebf7}
+.loc{display:inline-flex;align-items:center;gap:8px;margin-top:26px;padding:9px 16px;border:1px solid rgba(255,255,255,.35);border-radius:99px;font-size:.88rem;backdrop-filter:blur(6px)}
+.loc svg{color:var(--sand)}
+
+/* Chambres */
+.rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:48px;align-items:start}
+.card{background:#fff;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 0 var(--line),0 18px 40px -26px rgba(10,32,96,.35);transition:.35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 1px 0 var(--line),0 28px 50px -24px rgba(10,32,96,.45)}
+.card:hover .ph img{transform:scale(1.05)}
+.card .ph{aspect-ratio:4/3}
+.card.feat{outline:2px solid var(--sand)}
+.tag{position:absolute;top:14px;left:14px;z-index:2;background:var(--sand);color:var(--night);font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:99px}
+.cb{padding:26px;display:flex;flex-direction:column;gap:14px;flex:1}
+.cb h3{font-family:var(--serif);font-weight:500;font-size:1.5rem;color:var(--navy)}
+.price{font-family:var(--serif);font-size:1.7rem;color:var(--sand-d)}
+.price small{font:400 .85rem var(--sans);color:var(--mute)}
+.cb p{color:var(--mute);font-size:.95rem}
+.eq{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.eq li{font-size:.78rem;background:var(--ivory);border:1px solid var(--line);padding:4px 10px;border-radius:99px;color:var(--ink)}
+.cap{display:flex;align-items:center;gap:8px;font-size:.88rem;color:var(--mute);margin-top:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:600 .95rem var(--sans);padding:14px 26px;border-radius:99px;border:1.5px solid var(--navy);background:transparent;color:var(--navy);cursor:pointer;transition:.25s}
+.btn:hover{background:var(--navy);color:#fff}
+.btn.gold{background:var(--sand);border-color:var(--sand);color:var(--night)}
+.btn.gold:hover{background:var(--sand-d);border-color:var(--sand-d);color:#fff}
+.btn.wa{background:#1FA855;border-color:#1FA855;color:#fff}
+.btn.wa:hover{background:#178a45}
+.incl{margin-top:32px;display:flex;gap:12px;align-items:center;color:var(--navy);font-size:.95rem;padding:16px 20px;border:1px dashed var(--sand);border-radius:var(--r);background:#fff}
+.incl svg{color:var(--sand-d)}
+
+/* Espaces */
+.spaces{background:var(--night);color:#fff}
+.spaces h2{color:#fff}.spaces .lead{color:#aebbd8}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:22px;margin-top:48px}
+.sp{position:relative;border-radius:var(--r);overflow:hidden;min-height:340px;grid-column:span 6;display:flex;align-items:flex-end}
+.sp.w7{grid-column:span 7}.sp.w5{grid-column:span 5}
+.sp .ph{position:absolute;inset:0;background:linear-gradient(135deg,#1c3a7a,#0e2257)}
+.sp .ph::before{color:#8fb0e0}
+.sp:hover .ph img{transform:scale(1.06)}
+.sp::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 22%,rgba(7,21,63,.92));z-index:1}
+.sp div.t{position:relative;z-index:2;padding:26px}
+.sp h3{font-family:var(--serif);font-weight:500;font-size:1.5rem;margin-bottom:6px}
+.sp p{font-size:.92rem;color:#d3dcee;max-width:460px}
+
+/* Infos */
+.info{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.hours{background:#fff;border-radius:var(--r);padding:12px 28px;box-shadow:0 1px 0 var(--line)}
+.row{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border:0}
+.row span{display:flex;gap:12px;align-items:center;color:var(--mute)}
+.row span svg{color:var(--azur)}
+.row b{color:var(--navy);font-weight:600;text-align:right}
+
+/* Réassurance */
+.assure{background:#fff;padding:64px 0;border-block:1px solid var(--line)}
+.a4{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.a4 div{display:flex;flex-direction:column;gap:12px}
+.a4 .ic{width:52px;height:52px;border-radius:50%;background:var(--ivory);border:1px solid var(--sand);display:grid;place-items:center;color:var(--azur)}
+.a4 h3{font-family:var(--serif);font-weight:500;font-size:1.1rem;color:var(--navy)}
+.a4 p{font-size:.9rem;color:var(--mute)}
+
+/* Réservation inline CTA */
+.cta{background:linear-gradient(135deg,var(--navy),var(--azur));color:#fff;text-align:center}
+.cta h2{color:#fff;margin-inline:auto;max-width:700px}
+.cta p{color:#d6e3f7;margin-bottom:30px}
+.cta .row2{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.cta .btn:not(.gold):not(.wa){color:#fff;border-color:rgba(255,255,255,.6)}
+
+footer{background:var(--night);color:#aebbd8;padding:56px 0 130px;font-size:.9rem}
+.fg{display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px}
+footer b{font-family:var(--serif);color:#fff;font-size:1.3rem;font-weight:500}
+footer .fine{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font-size:.8rem;color:#7f8fb3}
+
+/* Bouton flottant */
+.fab{position:fixed;bottom:calc(22px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);z-index:60;display:inline-flex;align-items:center;gap:10px;padding:16px 38px;border:0;border-radius:99px;background:var(--sand);color:var(--night);font:600 1.02rem var(--sans);letter-spacing:.02em;cursor:pointer;box-shadow:0 12px 30px -8px rgba(7,21,63,.55),0 0 0 1px rgba(255,255,255,.4) inset;transition:.25s}
+.fab:hover{background:var(--sand-d);color:#fff;transform:translateX(-50%) translateY(-3px)}
+.fab:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--azur);outline-offset:3px}
+
+/* Modale */
+dialog{border:0;border-radius:24px;padding:0;width:min(560px,100% - 24px);max-height:94svh;margin:auto;box-shadow:0 40px 90px -20px rgba(7,21,63,.6);background:var(--ivory);color:var(--ink)}
+dialog::backdrop{background:rgba(7,21,63,.6);backdrop-filter:blur(4px)}
+.mh{background:var(--navy);color:#fff;padding:26px 28px;position:relative}
+.mh h2{color:#fff;font-size:1.6rem;margin:0 0 4px}
+.mh p{font-size:.9rem;color:#b9c7e4}
+.x{position:absolute;top:16px;right:16px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;cursor:pointer;display:grid;place-items:center}
+.x:hover{background:rgba(255,255,255,.25)}
+form{padding:26px 28px 28px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.f{display:flex;flex-direction:column;gap:6px}.f.full{grid-column:1/-1}
+label{font-size:.8rem;font-weight:600;color:var(--navy)}
+label i{color:var(--sand-d);font-style:normal}
+input,select{font:inherit;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);width:100%}
+input:focus,select:focus{border-color:var(--azur)}
+form .btn{width:100%}
+.est{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-radius:12px;background:#fff;border:1px dashed var(--sand);font-size:.9rem;color:var(--mute)}
+.est b{font-family:var(--serif);font-size:1.3rem;color:var(--sand-d)}
+.recap{padding:32px 28px 28px;text-align:center}
+.ok{width:64px;height:64px;border-radius:50%;background:#e6f5ec;color:#1FA855;display:grid;place-items:center;margin:0 auto 16px}
+.ok svg{width:30px;height:30px}
+.recap h3{font-family:var(--serif);font-weight:500;font-size:1.6rem;color:var(--navy)}
+.recap dl{margin:22px 0;text-align:left;background:#fff;border-radius:14px;padding:6px 20px}
+.recap dl div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.92rem}
+.recap dl div:last-child{border:0}
+.recap dt{color:var(--mute)}.recap dd{font-weight:600;color:var(--navy);text-align:right}
+[hidden]{display:none!important}
+
+
+
+@media(max-width:960px){
+ section{padding:68px 0}
+ .rooms{grid-template-columns:1fr;max-width:520px;margin-inline:auto}
+ .info{grid-template-columns:1fr;gap:36px}
+ .a4{grid-template-columns:1fr 1fr}
+ .sp,.sp.w7,.sp.w5{grid-column:span 12;min-height:300px}
+ .links{position:fixed;inset:72px 0 auto;flex-direction:column;gap:0;background:var(--ivory);padding:8px 20px 20px;box-shadow:0 20px 30px -20px rgba(0,0,0,.3);transform:translateY(-130%);transition:.35s;z-index:-1}
+ .links.o{transform:none}
+ .links a,header.s .links a{color:var(--ink);padding:16px 0;border-bottom:1px solid var(--line)}
+ .burger{display:block}
+}
+@media(max-width:560px){
+ form{grid-template-columns:1fr}
+ .a4{grid-template-columns:1fr}
+ .hero .wrap{padding-bottom:110px}
+ .row{flex-direction:column;gap:4px}.row b{text-align:left}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+
+body{overflow-x:clip}
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s);will-change:transform,opacity}
+.rv.l{transform:translateX(-48px)}.rv.r{transform:translateX(48px)}.rv.z{transform:scale(.92)}
+.rv.on{opacity:1;transform:none}
+.hero .ph img{transition:none;transform:scale(1.12);will-change:transform}
+.hero .wrap>*{opacity:0;animation:up 1s cubic-bezier(.2,.7,.2,1) forwards}
+.hero .wrap>:nth-child(2){animation-delay:.25s}.hero .wrap>:nth-child(3){animation-delay:.45s}.hero .wrap>:nth-child(4){animation-delay:.65s}.hero .wrap>:nth-child(1){animation-delay:.1s}
+@keyframes up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.bar{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,var(--sand),#F1D9A8);transform:scaleX(0);transform-origin:0 50%;z-index:70}
+.links a.act::after{width:100%}
+#infos{background:linear-gradient(180deg,var(--ivory),#fff)}
+.tg{display:flex;justify-content:space-between;align-items:center;width:100%;padding:13px 18px;border:1.5px solid var(--line);border-radius:14px;background:var(--ivory);color:var(--navy);font:600 .92rem var(--sans);cursor:pointer;transition:.25s}
+.tg:hover{border-color:var(--sand);background:#fff}
+.tg svg{transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.card.open .tg{border-color:var(--sand);background:#fff}
+.card.open .tg svg{transform:rotate(180deg)}
+.more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s cubic-bezier(.2,.7,.2,1),margin .55s;margin-top:-14px}
+.mi{overflow:hidden;min-height:0;display:flex;flex-direction:column;gap:14px;opacity:0;transition:opacity .35s}
+.card.open .more{grid-template-rows:1fr;margin-top:0}
+.card.open .mi{opacity:1;transition-delay:.12s}
+.eq li{opacity:0;transform:translateY(8px);transition:opacity .4s,transform .4s}
+.card.open .eq li{opacity:1;transform:none;transition-delay:calc(.2s + var(--k,0)*55ms)}
+.btn{position:relative;overflow:hidden}
+.btn.gold::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s}
+.btn.gold:hover::after{transform:translateX(120%)}
+.btn:active{transform:scale(.97)}
+.fab:active{transform:translateX(-50%) scale(.97)}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;animation:ring 3.2s infinite;pointer-events:none}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(201,166,107,.6)}70%,100%{box-shadow:0 0 0 18px rgba(201,166,107,0)}}
+.sp div.t{transition:transform .5s cubic-bezier(.2,.7,.2,1)}.sp:hover div.t{transform:translateY(-8px)}
+.a4 .ic{transition:.35s}.a4>div:hover .ic{background:var(--navy);color:#fff;transform:translateY(-4px) rotate(-6deg)}
+.hours .row{transition:transform .3s,background .3s}.hours .row:hover{transform:translateX(6px)}
+dialog[open]{animation:pop .45s cubic-bezier(.2,.8,.2,1)}
+dialog[open]::backdrop{animation:fade .35s}
+@keyframes pop{from{opacity:0;transform:translateY(26px) scale(.97)}}
+@keyframes fade{from{opacity:0}}
+@media(max-width:560px){.rv.l{transform:translateX(-24px)}.rv.r{transform:translateX(24px)}}
+@media(prefers-reduced-motion:reduce){.hero .wrap>*{opacity:1;animation:none}.fab::before{animation:none}.hero .ph img{transform:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+ <symbol id="wifi" viewBox="0 0 24 24"><path d="M12 20h.01M2 8.8a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16.4a5 5 0 0 1 7 0"/></symbol>
+ <symbol id="snow" viewBox="0 0 24 24"><path d="M2 12h20M12 2v20m-7-17 14 14M19 5 5 19"/></symbol>
+ <symbol id="car" viewBox="0 0 24 24"><path d="M19 17h2v-5l-2-5H5l-2 5v5h2M5 17a2 2 0 1 0 4 0m6 0a2 2 0 1 0 4 0M9 17h6M3 12h18"/></symbol>
+ <symbol id="pool" viewBox="0 0 24 24"><path d="M2 16c2 0 2-1.5 5-1.5s3 1.5 5 1.5 3-1.5 5-1.5 3 1.5 5 1.5M2 21c2 0 2-1.5 5-1.5s3 1.5 5 1.5 3-1.5 5-1.5 3 1.5 5 1.5M8 14V5a2 2 0 0 1 4 0M16 14V5a2 2 0 0 0-4 0M8 9h8"/></symbol>
+ <symbol id="users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+ <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+ <symbol id="key" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 9.8-9.8M17 6l3 3m-5-1 3 3"/></symbol>
+ <symbol id="out" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4m7 14 5-5-5-5m5 5H9"/></symbol>
+ <symbol id="fork" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h2a2 2 0 0 0 2-2V2M6 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></symbol>
+ <symbol id="shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.7 9a1 1 0 0 1-.6 0C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.2-2.7a1.2 1.2 0 0 1 1.6 0C14.5 3.8 17 5 19 5a1 1 0 0 1 1 1Z"/><path d="m9 12 2 2 4-4"/></symbol>
+ <symbol id="spark" viewBox="0 0 24 24"><path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2Z"/></symbol>
+ <symbol id="zap" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9Z"/></symbol>
+ <symbol id="chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+ <symbol id="check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+ <symbol id="x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+ <symbol id="menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+ <symbol id="tv" viewBox="0 0 24 24"><rect width="20" height="15" x="2" y="7" rx="2"/><path d="m17 2-5 5-5-5"/></symbol>
+ <symbol id="bed" viewBox="0 0 24 24"><path d="M2 4v16M2 8h18a2 2 0 0 1 2 2v10M2 17h20M6 8v9"/></symbol>
+</svg>
+
+<header id="hd">
+ <div class="wrap nav">
+  <a href="#accueil" class="logo" aria-label="Hôtel Azur — accueil">
+   <!-- LOGO : images/logo-hotel-azur.webp -->
+   <img class="logo-img" src="images/logo-hotel-azur.webp" alt="Logo Hôtel Azur">
+   <b>Hôtel Azur</b>
+  </a>
+  <nav class="links" id="links" aria-label="Navigation principale">
+   <a href="#accueil">Accueil</a><a href="#chambres">Chambres</a><a href="#espaces">Espaces &amp; Services</a><a href="#infos">Infos pratiques</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false"><svg class="i" style="width:26px;height:26px"><use href="#menu"/></svg></button>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+ <figure class="ph" data-name="images/hero-piscine-hotel-azur.jpg"><img src="images/hero-piscine-hotel-azur.jpg" alt="Piscine et transats de l’Hôtel Azur" onerror="this.remove()"></figure>
+ <div class="wrap">
+  <div class="eyebrow">Hôtel · Abidjan, Côte d’Ivoire</div>
+  <h1>Hôtel Azur — <em>l’élégance et le calme</em> au cœur d’Abidjan.</h1>
+  <p>Chambres modernes, piscine, restaurant et parking sécurisé pour vos séjours d’affaires ou de détente.</p>
+  <a class="loc" href="https://www.google.com/maps/search/?api=1&query=Abidjan+Côte+d%27Ivoire" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg>Abidjan, Côte d’Ivoire</a>
+ </div>
+</section>
+
+<section id="chambres">
+ <div class="wrap">
+  <div class="eyebrow rv">Nos chambres &amp; tarifs</div>
+  <h2 class="rv">Trois façons de séjourner à l’Azur</h2>
+  <p class="lead rv">Du séjour d’affaires efficace à la suite d’exception, chaque chambre est pensée pour votre repos.</p>
+  <div class="rooms">
+   <article class="card rv">
+    <figure class="ph" data-name="images/chambre-standard.jpg"><img src="images/chambre-standard.jpg" alt="Chambre Standard avec lit double" loading="lazy" onerror="this.remove()"></figure>
+    <div class="cb"><h3>Chambre Standard</h3><div class="cap"><svg class="i"><use href="#users"/></svg>1 à 2 personnes</div><button class="tg" type="button" aria-expanded="false"><span>Voir les détails</span><svg class="i"><use href="#chev"/></svg></button><div class="more"><div class="mi"><div class="price">50 000 FCFA <small>/ nuit</small></div><p>Confortable et fonctionnelle, idéale pour un séjour d’affaires ou un court passage au calme.</p><ul class="eq"><li>Lit double</li><li>Climatisation</li><li>Wi-Fi haut débit</li><li>TV écran plat</li><li>Salle d’eau privée</li><li>Eau chaude</li></ul><button class="btn" data-room="standard">Choisir</button></div></div></div>
+   </article>
+   <article class="card feat rv">
+    <figure class="ph" data-name="images/chambre-superieure.jpg"><span class="tag">Le plus choisi</span><img src="images/chambre-superieure.jpg" alt="Chambre Supérieure avec coin bureau" loading="lazy" onerror="this.remove()"></figure>
+    <div class="cb"><h3>Chambre Supérieure</h3><div class="cap"><svg class="i"><use href="#users"/></svg>2 personnes</div><button class="tg" type="button" aria-expanded="false"><span>Voir les détails</span><svg class="i"><use href="#chev"/></svg></button><div class="more"><div class="mi"><div class="price">80 000 FCFA <small>/ nuit</small></div><p>Plus spacieuse et lumineuse, pensée pour allier travail et détente avec un niveau de confort supérieur.</p><ul class="eq"><li>Grand lit</li><li>Coin bureau</li><li>Climatisation</li><li>Wi-Fi haut débit</li><li>Mini-réfrigérateur</li><li>TV écran plat</li><li>Coffre-fort</li><li>Eau chaude</li></ul><button class="btn gold" data-room="superieure">Choisir</button></div></div></div>
+   </article>
+   <article class="card rv">
+    <figure class="ph" data-name="images/suite-senior.jpg"><img src="images/suite-senior.jpg" alt="Suite Senior avec baignoire et salon" loading="lazy" onerror="this.remove()"></figure>
+    <div class="cb"><h3>Suite Senior</h3><div class="cap"><svg class="i"><use href="#users"/></svg>2 à 3 personnes</div><button class="tg" type="button" aria-expanded="false"><span>Voir les détails</span><svg class="i"><use href="#chev"/></svg></button><div class="more"><div class="mi"><div class="price">150 000 FCFA <small>/ nuit</small></div><p>Notre suite haut de gamme offrant de beaux volumes et un salon privé pour un séjour d’exception.</p><ul class="eq"><li>Lit King Size</li><li>Salon privé séparé</li><li>Climatisation</li><li>Wi-Fi haut débit</li><li>Mini-bar</li><li>TV grand écran</li><li>Salle de bain spacieuse</li></ul><button class="btn" data-room="suite">Choisir</button></div></div></div>
+   </article>
+  </div>
+  <div class="incl rv"><svg class="i"><use href="#spark"/></svg><span><b>Tarifs par nuitée</b> — petit-déjeuner, accès piscine, Wi-Fi et parking sécurisé inclus.</span></div>
+ </div>
+</section>
+
+<section class="spaces" id="espaces">
+ <div class="wrap">
+  <div class="eyebrow rv">Nos espaces &amp; services</div>
+  <h2 class="rv">Tout pour votre confort, sous un même toit</h2>
+  <p class="lead rv">Accueil, table, détente et sécurité : découvrez les lieux qui font l’Azur.</p>
+  <div class="grid">
+   <article class="sp w7 rv"><figure class="ph" data-name="images/espace-reception.jpg"><img src="images/espace-reception.jpg" alt="Réception de l’Hôtel Azur" loading="lazy" onerror="this.remove()"></figure>
+    <div class="t"><h3>La Réception</h3><p>Accueil professionnel et discret 24h/24 pour faciliter l’arrivée, les déplacements et toutes les demandes durant le séjour.</p></div></article>
+   <article class="sp w5 rv"><figure class="ph" data-name="images/espace-restaurant.jpg"><img src="images/espace-restaurant.jpg" alt="Salle du restaurant" loading="lazy" onerror="this.remove()"></figure>
+    <div class="t"><h3>Le Restaurant &amp; la Salle à manger</h3><p>Salle climatisée et élégante : cuisine ivoirienne raffinée et plats internationaux, du petit-déjeuner au dîner.</p></div></article>
+   <article class="sp w5 rv"><figure class="ph" data-name="images/espace-piscine.jpg"><img src="images/espace-piscine.jpg" alt="Piscine extérieure" loading="lazy" onerror="this.remove()"></figure>
+    <div class="t"><h3>La Piscine</h3><p>Espace extérieur calme et entretenu quotidiennement, idéal pour se détendre après ses rendez-vous.</p></div></article>
+   <article class="sp w7 rv"><figure class="ph" data-name="images/espace-garage-parking.jpg"><img src="images/espace-garage-parking.jpg" alt="Garage privé surveillé" loading="lazy" onerror="this.remove()"></figure>
+    <div class="t"><h3>L’Espace Garage / Parking</h3><p>Garage privé, fermé et surveillé jour et nuit, réservé aux clients de l’hôtel.</p></div></article>
+  </div>
+  <!-- Optionnel : images/petit-dejeuner.jpg (inutilisée dans la maquette, réutilisable) -->
+ </div>
+</section>
+
+<section id="infos">
+ <div class="wrap info">
+  <div class="rv">
+   <div class="eyebrow">Horaires &amp; infos pratiques</div>
+   <h2>Tout savoir avant de réserver</h2>
+   <p class="lead">Des horaires clairs, une arrivée sans stress. Besoin d’un renseignement ? Notre réception répond 24h/24.</p>
+   <a class="loc" style="color:var(--navy);border-color:var(--sand);margin-top:28px" href="https://www.google.com/maps/search/?api=1&query=Abidjan+Côte+d%27Ivoire" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg>Abidjan, Côte d’Ivoire</a>
+  </div>
+  <div class="hours rv">
+   <div class="row"><span><svg class="i"><use href="#clock"/></svg>Réception &amp; garage sécurisé</span><b>24h/24 – 7j/7</b></div>
+   <div class="row"><span><svg class="i"><use href="#key"/></svg>Arrivée (check-in)</span><b>À partir de 14h00</b></div>
+   <div class="row"><span><svg class="i"><use href="#out"/></svg>Départ (check-out)</span><b>Jusqu’à 12h00</b></div>
+   <div class="row"><span><svg class="i"><use href="#fork"/></svg>Restaurant &amp; salle à manger</span><b>06h30 – 22h30</b></div>
+   <div class="row"><span><svg class="i"><use href="#pool"/></svg>Piscine</span><b>08h00 – 20h00</b></div>
+  </div>
+ </div>
+</section>
+
+<div class="assure">
+ <div class="wrap a4">
+  <div class="rv"><span class="ic"><svg class="i"><use href="#spark"/></svg></span><h3>Propreté &amp; calme</h3><p>Garantis dans tous les espaces de l’hôtel.</p></div>
+  <div class="rv"><span class="ic"><svg class="i"><use href="#wifi"/></svg></span><h3>Wi-Fi rapide</h3><p>Dans les chambres et les espaces communs.</p></div>
+  <div class="rv"><span class="ic"><svg class="i"><use href="#shield"/></svg></span><h3>Sécurité 24h/24</h3><p>Parking privé surveillé jour et nuit.</p></div>
+  <div class="rv"><span class="ic"><svg class="i"><use href="#zap"/></svg></span><h3>Réservation express</h3><p>Simple, rapide, avec confirmation immédiate.</p></div>
+ </div>
+</div>
+
+<section class="cta" id="reservation">
+ <div class="wrap">
+  <h2 class="rv">Votre chambre vous attend à Abidjan</h2>
+  <p class="rv">Réservez en quelques secondes, sans quitter la page.</p>
+  <div class="row2 rv">
+   <button class="btn gold" data-open>Réserver maintenant</button>
+   <a class="btn wa" href="https://wa.me/2250700000000?text=Bonjour%20H%C3%B4tel%20Azur%2C%20je%20souhaite%20r%C3%A9server." target="_blank" rel="noopener">Réserver sur WhatsApp</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fg">
+   <div><b>Hôtel Azur</b><p style="margin-top:8px;display:flex;gap:8px;align-items:center"><svg class="i"><use href="#pin"/></svg>Abidjan, Côte d’Ivoire</p></div>
+   <div><p>Réception &amp; garage : 24h/24 – 7j/7</p><p>Check-in 14h00 · Check-out 12h00</p><p>Restaurant 06h30 – 22h30 · Piscine 08h00 – 20h00</p></div>
+  </div>
+   </div>
+</footer>
+
+<button class="fab" data-open aria-haspopup="dialog">Réserver</button>
+
+<dialog id="dlg" aria-labelledby="dt">
+ <div class="mh"><button class="x" id="close" aria-label="Fermer"><svg class="i"><use href="#x"/></svg></button><h2 id="dt">Réservation rapide</h2><p>Quelques secondes suffisent. Confirmation immédiate.</p></div>
+ <form id="form" novalidate>
+  <div class="f full"><label for="nom">Nom complet <i>*</i></label><input id="nom" required autocomplete="name" placeholder="Ex. Aïcha Koné"></div>
+  <div class="f full"><label for="tel">Téléphone / WhatsApp <i>*</i></label><input id="tel" type="tel" required autocomplete="tel" placeholder="+225 07 00 00 00 00"></div>
+  <div class="f"><label for="arr">Arrivée <i>*</i></label><input id="arr" type="date" required></div>
+  <div class="f"><label for="dep">Départ <i>*</i></label><input id="dep" type="date" required></div>
+  <div class="f"><label for="room">Type de chambre</label>
+   <select id="room"><option value="standard">Chambre Standard — 50 000 FCFA</option><option value="superieure">Chambre Supérieure — 80 000 FCFA</option><option value="suite">Suite Senior — 150 000 FCFA</option></select></div>
+  <div class="f"><label for="pax">Personnes</label><select id="pax"><option>1</option><option selected>2</option><option>3+</option></select></div>
+  <div class="est" aria-live="polite"><span id="nights">Choisissez vos dates</span><b id="total">—</b></div>
+  <p id="err" style="grid-column:1/-1;color:#b42318;font-size:.85rem" hidden></p>
+  <button class="btn gold" type="submit" style="grid-column:1/-1">Confirmer la réservation</button>
+  <a class="btn wa" style="grid-column:1/-1" id="wa" href="#" target="_blank" rel="noopener">Réserver sur WhatsApp</a>
+ </form>
+ <div class="recap" id="recap" hidden>
+  <div class="ok"><svg class="i"><use href="#check"/></svg></div>
+  <h3>Réservation confirmée</h3><p style="color:var(--mute);margin-top:6px">Merci <b id="rn"></b> ! Voici votre récapitulatif.</p>
+  <dl id="rl"></dl>
+  <button class="btn" id="again">Terminer</button>
+ </div>
+</dialog>
+
+<script>
+const R={standard:["Chambre Standard",50000],superieure:["Chambre Supérieure",80000],suite:["Suite Senior",150000]};
+const $=s=>document.querySelector(s),dlg=$("#dlg"),form=$("#form"),recap=$("#recap");
+const fmt=n=>n.toLocaleString("fr-FR").replace(/[\u202f\u00a0]/g," ")+" FCFA";
+const iso=d=>d.toISOString().slice(0,10);
+const today=new Date(),tom=new Date(Date.now()+864e5);
+$("#arr").min=iso(today);$("#dep").min=iso(tom);
+
+function open(room){
+  if(room)$("#room").value=room;
+  form.hidden=false;recap.hidden=true;$(".mh").hidden=false;calc();
+  dlg.showModal();
+}
+document.querySelectorAll("[data-open]").forEach(b=>b.onclick=()=>open());
+document.querySelectorAll("[data-room]").forEach(b=>b.onclick=()=>open(b.dataset.room));
+$("#close").onclick=()=>dlg.close();
+$("#again").onclick=()=>{form.reset();dlg.close()};
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+
+function nights(){const a=new Date($("#arr").value),d=new Date($("#dep").value);return(a&&d&&d>a)?Math.round((d-a)/864e5):0}
+function calc(){
+  const n=nights(),p=R[$("#room").value][1];
+  $("#nights").textContent=n?n+" nuit"+(n>1?"s":"")+" × "+fmt(p):"Choisissez vos dates";
+  $("#total").textContent=n?fmt(n*p):"—";
+  const a=$("#arr").value;if(a){const m=new Date(new Date(a).getTime()+864e5);$("#dep").min=iso(m)}
+  const [rn]=R[$("#room").value];
+  $("#wa").href="https://wa.me/2250700000000?text="+encodeURIComponent(`Bonjour Hôtel Azur, je souhaite réserver : ${rn}, du ${$("#arr").value||"…"} au ${$("#dep").value||"…"}, ${$("#pax").value} pers. Nom : ${$("#nom").value||"…"}.`);
+}
+["arr","dep","room","pax","nom"].forEach(i=>$("#"+i).addEventListener("input",calc));
+
+form.addEventListener("submit",e=>{
+  e.preventDefault();const err=$("#err");
+  if(!$("#nom").value.trim()||!$("#tel").value.trim()||!$("#arr").value||!$("#dep").value){err.textContent="Merci de renseigner tous les champs obligatoires (*).";err.hidden=false;return}
+  if(!nights()){err.textContent="La date de départ doit être après la date d’arrivée.";err.hidden=false;return}
+  err.hidden=true;
+  const [rn,p]=R[$("#room").value],n=nights(),f=v=>new Date(v).toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"});
+  $("#rn").textContent=$("#nom").value.trim();
+  $("#rl").innerHTML=[["Chambre",rn],["Arrivée",f($("#arr").value)+" · dès 14h00"],["Départ",f($("#dep").value)+" · avant 12h00"],["Personnes",$("#pax").value],["Durée",n+" nuit"+(n>1?"s":"")],["Contact",$("#tel").value],["Total estimé",fmt(n*p)]].map(([a,b])=>`<div><dt>${a}</dt><dd>${b.replace(/</g,"&lt;")}</dd></div>`).join("");
+  form.hidden=true;$(".mh").hidden=true;recap.hidden=false;
+});
+
+/* nav */
+const hd=$("#hd"),lk=$("#links"),bg=$("#burger");
+const sc=()=>hd.classList.toggle("s",scrollY>40);sc();addEventListener("scroll",sc,{passive:true});
+bg.onclick=()=>{const o=lk.classList.toggle("o");bg.setAttribute("aria-expanded",o);if(o)hd.classList.add("s")};
+lk.querySelectorAll("a").forEach(a=>a.onclick=()=>{lk.classList.remove("o");bg.setAttribute("aria-expanded",false)});
+
+/* animations */
+const $$=(s,fn)=>document.querySelectorAll(s).forEach(fn);
+$$(".rooms .card",(e,i)=>e.style.setProperty("--d",i*.14+"s"));
+$$(".grid .sp",(e,i)=>e.classList.add(i%2?"r":"l"));
+$$(".info>div:first-child",e=>e.classList.add("l"));
+$$(".info .hours",e=>{e.classList.remove("rv")});
+$$(".hours .row",(e,i)=>{e.classList.add("rv","r");e.style.setProperty("--d",i*.09+"s")});
+$$(".a4>div",(e,i)=>{e.classList.add("z");e.style.setProperty("--d",i*.1+"s")});
+$$(".incl",e=>e.classList.add("z"));
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;const t=x.target;t.classList.add("on");io.unobserve(t);
+ const d=parseFloat(t.style.getPropertyValue("--d"))||0;
+ setTimeout(()=>{t.classList.remove("rv","on","l","r","z");t.style.removeProperty("--d")},(d+1.2)*1000)}),{threshold:.12,rootMargin:"0px 0px -6% 0px"});
+$$(".rv",e=>io.observe(e));
+
+/* cartes repliables */
+$$(".card",c=>{const b=c.querySelector(".tg"),s=b.querySelector("span"),m=c.querySelector(".mi");m.inert=true;
+ c.querySelectorAll(".eq li").forEach((li,k)=>li.style.setProperty("--k",k));
+ b.onclick=()=>{const o=c.classList.toggle("open");b.setAttribute("aria-expanded",o);m.inert=!o;s.textContent=o?"Masquer les détails":"Voir les détails"}});
+
+/* progression + parallaxe */
+const bar=document.createElement("div");bar.className="bar";document.body.prepend(bar);
+const him=document.querySelector(".hero .ph img"),mq=matchMedia("(prefers-reduced-motion:reduce)");let tk=false;
+function frame(){tk=false;const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+ bar.style.transform="scaleX("+(h>0?y/h:0)+")";
+ if(him&&!mq.matches&&y<innerHeight*1.2)him.style.transform="translate3d(0,"+y*.22+"px,0) scale(1.12)"}
+addEventListener("scroll",()=>{if(!tk){tk=true;requestAnimationFrame(frame)}},{passive:true});frame();
+
+/* lien actif */
+const so=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)lk.querySelectorAll("a").forEach(a=>a.classList.toggle("act",a.getAttribute("href")==="#"+x.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+["accueil","chambres","espaces","infos"].forEach(id=>so.observe(document.getElementById(id)));
+</script>
+</body>
+</html>
